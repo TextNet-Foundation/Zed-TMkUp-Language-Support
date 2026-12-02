@@ -9,4 +9,4 @@ license = "GPL-3.0-or-later"
 
 [grammars.tmkup]
 repository = "https://github.com/TextNet-Foundation/tree-sitter-tmkup"
-commit = "82d4404"
+commit = "82d4404b8c5d72d0b9f8b72d22a7aee4dbfbda60"
