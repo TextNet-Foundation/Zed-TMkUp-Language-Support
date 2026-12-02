@@ -1,0 +1,6 @@
+name = "TMkUp"
+grammar = "tmkup"
+path_suffixes = ["tmkup", "tmk"]
+line_comments = ["// "]
+block_comment = ["/*", "*/"]
+auto_indent = true
